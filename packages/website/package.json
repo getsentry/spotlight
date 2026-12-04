@@ -13,7 +13,8 @@
   },
   "dependencies": {
     "@astrojs/vercel": "^11.0.3",
-    "astro": "^7.4.7"
+    "astro": "^7.4.7",
+    "cookie": "^2.0.1"
   },
   "volta": {
     "extends": "../../package.json"

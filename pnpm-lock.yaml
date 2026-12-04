@@ -374,6 +374,9 @@ importers:
       astro:
         specifier: ^7.4.7
         version: 7.4.7(@types/node@25.5.0)(@vercel/functions@3.5.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.43.1)(tsx@4.20.3)(yaml@2.9.1)
+      cookie:
+        specifier: ^2.0.1
+        version: 2.0.1
 
 packages:
 
