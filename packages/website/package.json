@@ -12,28 +12,8 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/react": "^6.0.1",
-    "@astrojs/starlight": "^0.41.5",
-    "@astrojs/starlight-tailwind": "^5.0.0",
     "@astrojs/vercel": "^11.0.3",
-    "@fontsource/raleway": "catalog:",
-    "@sentry/astro": "catalog:",
-    "@sentry/starlight-theme": "^0.3.0",
-    "@tailwindcss/vite": "catalog:",
-    "@types/react": "catalog:",
-    "@types/react-dom": "catalog:",
-    "@vercel/analytics": "^1.6.1",
-    "astro": "^7.4.7",
-    "cookie": "^2.0.1",
-    "react": "catalog:",
-    "react-dom": "catalog:",
-    "sharp": "^0.35.5",
-    "shiki": "^3.13.0",
-    "tailwindcss": "catalog:"
-  },
-  "devDependencies": {
-    "@tailwindcss/typography": "^0.5.15",
-    "typescript": "catalog:"
+    "astro": "^7.4.7"
   },
   "volta": {
     "extends": "../../package.json"
