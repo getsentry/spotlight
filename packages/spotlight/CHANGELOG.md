@@ -1,5 +1,32 @@
 # @spotlightjs/spotlight
 
+## 4.12.2
+
+### Bug Fixes 🐛
+
+#### Deps
+
+- Bump tar to 8.x and i18next to 26.3.4+ for security alerts by @sentry-junior in [#1385](https://github.com/getsentry/spotlight/pull/1385)
+- Force patched glob and minimatch majors for build tools by @sentry-junior in [#1382](https://github.com/getsentry/spotlight/pull/1382)
+- Resolve critical and high pnpm audit advisories by @sentry-junior in [#1381](https://github.com/getsentry/spotlight/pull/1381)
+
+#### Other
+
+- (ui) Make event Context tab attachment previews expandable by @antonis with @claude and @Copilot in [#1358](https://github.com/getsentry/spotlight/pull/1358)
+
+### Internal Changes 🔧
+
+#### Deps
+
+- Bump astro from 7.2.8 to 7.4.7 by @dependabot in [#1380](https://github.com/getsentry/spotlight/pull/1380)
+- Bump @hono/node-server from 2.1.3 to 2.1.6 by @dependabot in [#1378](https://github.com/getsentry/spotlight/pull/1378)
+- Bump @hono/node-server from 2.0.10 to 2.1.3 by @dependabot in [#1377](https://github.com/getsentry/spotlight/pull/1377)
+
+#### Other
+
+- (deps-dev) Bump happy-dom from 20.8.9 to 21.0.4 by @dependabot in [#1373](https://github.com/getsentry/spotlight/pull/1373)
+- (release) Bump getsentry/craft to v3 and update config by @BYK with @sentry-junior in [#1376](https://github.com/getsentry/spotlight/pull/1376)
+
 ## 4.12.1
 
 ### Bug Fixes 🐛
