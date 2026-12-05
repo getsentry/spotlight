@@ -1,6 +1,7 @@
 import { ErrorBoundary } from "@sentry/react";
 import { ReactComponent as Logo } from "@spotlight/ui/assets/glyph.svg";
 import { Navigate, Route, Routes } from "react-router-dom";
+import { MovedNotice } from "./MovedNotice";
 import { ShikiProvider } from "./ShikiProvider";
 // TODO: we'll lazy load this in case of multiple routes
 import { Telemetry } from "./telemetry";
@@ -22,6 +23,7 @@ export default function App({ sidecarUrl }: AppProps) {
           </Routes>
         </ShikiProvider>
       </ErrorBoundary>
+      <MovedNotice />
     </div>
   );
 }

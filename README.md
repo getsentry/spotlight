@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **Spotlight has moved to [`sentry local`](https://cli.sentry.dev/commands/local/) in Sentry CLI v4.** Spotlight 4.x gets no more updates.
+> See the [migration guide](https://cli.sentry.dev/migrating-from-spotlight/) to switch.
+
 <p align="center">
   <a href="https://blog.sentry.io/sentry-for-development/" target="_blank">
     <img src="https://raw.githubusercontent.com/getsentry/spotlight/main/.github/spotlight-hero-v2.jpg?utm_source=github&utm_medium=logo" alt="Spotlight">
@@ -5,7 +9,7 @@
 </p>
 
 <p align="center">
-  <strong>For more information, <a href="https://spotlightjs.com/docs/getting-started/">see our documentation.</a></strong>
+  <strong>Spotlight is now <code>sentry local</code>. <a href="https://cli.sentry.dev/migrating-from-spotlight/">See the migration guide.</a></strong>
 </p>
 
 # What's Spotlight? [![npm version](https://img.shields.io/npm/v/@spotlightjs/spotlight.svg)](https://www.npmjs.com/package/@spotlightjs/spotlight)
@@ -38,14 +42,14 @@ Spotlight uses Sentry SDKs to capture telemetry data and sends it to the Sidecar
 
 ## Links
 
-- [![Documentation](https://img.shields.io/badge/documentation-spotlight-indigo.svg)](https://spotlightjs.com/about/)
+- [![Documentation](https://img.shields.io/badge/documentation-sentry%20local-indigo.svg)](https://cli.sentry.dev/commands/local/)
 - [![Discord](https://img.shields.io/discord/621778831602221064)](https://discord.gg/EJjqM3XtXQ)
 - [![Stack Overflow](https://img.shields.io/badge/stack%20overflow-sentry-green.svg)](http://stackoverflow.com/questions/tagged/sentry)
 - [![Twitter Follow](https://img.shields.io/twitter/follow/getsentry?label=getsentry&style=social)](https://twitter.com/intent/follow?screen_name=getsentry)
 
 ## Resources
 
-- [Contribute](https://spotlightjs.com/docs/contribute/)
-- [Setup Spotlight](https://spotlightjs.com/docs/getting-started)
-- [Configuration](https://spotlightjs.com/docs/reference/configuration/)
-- [Sidecar](https://spotlightjs.com/docs/sidecar/)
+- [Migrating from Spotlight](https://cli.sentry.dev/migrating-from-spotlight/)
+- [`sentry local` documentation](https://cli.sentry.dev/commands/local/)
+- [SDK setup](https://cli.sentry.dev/commands/local/#sdk-setup)
+- [Contributing to Sentry CLI](https://cli.sentry.dev/contributing/)
