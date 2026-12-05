@@ -1,0 +1,21 @@
+---
+// Catch-all for any path the redirects in astro.config.mjs don't cover.
+import { MIGRATION } from "../urls.mjs";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="refresh" content={`0; url=${MIGRATION}`} />
+    <link rel="canonical" href={MIGRATION} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Spotlight has moved to sentry local</title>
+  </head>
+  <body>
+    <h1>Spotlight has moved to <code>sentry local</code></h1>
+    <p>Spotlight is now part of Sentry CLI v4. <a href={MIGRATION}>Read the migration guide</a>.</p>
+  </body>
+</html>

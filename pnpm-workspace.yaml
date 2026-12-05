@@ -7,7 +7,6 @@ catalog:
   "@types/node": ^22.15.21
   "@types/react": ^18.3.11
   "@types/react-dom": ^18.3.0
-  "@sentry/astro": ^10.78.0
   "@sentry/core": ^10.78.0
   "@sentry/node": ^10.78.0
   react: ^18.3.1
