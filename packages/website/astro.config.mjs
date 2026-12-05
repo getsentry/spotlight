@@ -7,9 +7,9 @@ import { CLI_DOCS, MIGRATION } from "./src/urls.mjs";
 const LOCAL = `${CLI_DOCS}/commands/local/`;
 const LOCAL_RUN = `${LOCAL}#sentry-local-run-command`;
 const LOCAL_SERVE = `${LOCAL}#sentry-local-serve`;
-const SDK_SETUP = `${LOCAL}#sdk-setup`;
-const MCP = `${CLI_DOCS}/agent-guidance/#capture-events-locally-spotlight`;
+const SDK_SETUP = `${MIGRATION}#sdk-setup`;
 const CONTRIBUTING = `${CLI_DOCS}/contributing/`;
+const AGENTS = `${MIGRATION}#agents-instead-of-spotlight-mcp`;
 
 export default defineConfig({
   site: "https://spotlightjs.com",
@@ -30,16 +30,16 @@ export default defineConfig({
     "/docs/quickstart/turborepo": LOCAL_RUN,
     "/docs/quickstart/nextjs": SDK_SETUP,
     "/docs/sdk": SDK_SETUP,
-    "/docs/desktop-app": `${LOCAL}#browser-ui`,
+    "/docs/desktop-app": `${MIGRATION}#viewer-instead-of-the-desktop-app`,
 
     "/docs/sidecar": LOCAL_SERVE,
-    "/docs/sidecar/docker": `${CLI_DOCS}/getting-started/#docker`,
+    "/docs/sidecar/docker": `${MIGRATION}#docker`,
     "/docs/sidecar/npx": LOCAL_SERVE,
     "/docs/sidecar/webpack": LOCAL_SERVE,
 
-    "/docs/mcp": MCP,
-    "/docs/mcp/tools": MCP,
-    "/docs/mcp/workflows": MCP,
+    "/docs/mcp": AGENTS,
+    "/docs/mcp/tools": AGENTS,
+    "/docs/mcp/workflows": AGENTS,
 
     "/docs/reference/console": LOCAL,
     "/docs/reference/integration": LOCAL,
@@ -55,6 +55,13 @@ export default defineConfig({
     "/about": MIGRATION,
     "/contribute": CONTRIBUTING,
     "/docs/reference/configuration": LOCAL,
+
+    // Linked from SDK debug messages and the changelog.
+    "/sidecar": LOCAL_SERVE,
+    "/sidecar/npx": LOCAL_SERVE,
+    "/setup": MIGRATION,
+    "/setup/nextjs": SDK_SETUP,
+    "/setup/migration": MIGRATION,
   },
   output: "static",
   adapter: vercel(),
