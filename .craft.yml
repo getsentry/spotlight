@@ -24,6 +24,9 @@ artifactProvider:
 targets:
   - name: npm
     path: packages/spotlight
+    # Spotlight 5 on npm is a forwarder to `sentry local`. A 4.x release must
+    # not take the `latest` tag back from it.
+    checkPackageName: "@spotlightjs/spotlight"
 
   - name: github
     tagPrefix: "@spotlightjs/spotlight@"
