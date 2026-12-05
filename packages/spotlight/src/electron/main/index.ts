@@ -7,6 +7,7 @@ import { autoUpdater } from "electron-updater";
 import { sentryBaseConfig } from "../../sentry-config";
 import { DEFAULT_PORT } from "../../server/constants";
 import { setupSpotlight } from "../../server/main";
+import { MIGRATION_GUIDE_URL } from "../../shared/constants";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -400,7 +401,7 @@ const template: Electron.MenuItemConstructorOptions[] = [
       {
         label: "Learn More",
         click: async () => {
-          await shell.openExternal("https://spotlightjs.com");
+          await shell.openExternal(MIGRATION_GUIDE_URL);
         },
       },
     ],

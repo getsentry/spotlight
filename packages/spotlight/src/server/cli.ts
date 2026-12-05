@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import { parseArgs } from "node:util";
 import { metrics } from "@sentry/node";
+import { MIGRATION_GUIDE_URL } from "../shared/constants.ts";
 import showHelp from "./cli/help.ts";
 import mcp from "./cli/mcp.ts";
 import run from "./cli/run.ts";
@@ -156,6 +157,9 @@ export async function main({
   }
   const spotlightVersion = process.env.npm_package_version || "{unknown}";
   logger.info(`Spotlight by Sentry - v${spotlightVersion}`);
+  logger.warn(
+    `Spotlight has moved to \`sentry local\` (Sentry CLI v4). Spotlight 4.x won't get more updates. Migration guide: ${MIGRATION_GUIDE_URL}`,
+  );
 
   metrics.count("cli.invocation", 1, {
     attributes: {
