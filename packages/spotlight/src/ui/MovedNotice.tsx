@@ -22,8 +22,12 @@ export function MovedNotice() {
           Spotlight has moved to <code className="bg-primary-800 rounded px-1">sentry local</code>
         </p>
         <p className="text-primary-200 mt-1">
-          This is the last Spotlight release and it won't get updates. Sentry CLI's{" "}
-          <code className="bg-primary-800 rounded px-1">sentry local</code> replaces it.
+          Spotlight 4.x won't get more updates. Sentry CLI's{" "}
+          <code className="bg-primary-800 rounded px-1">sentry local</code> replaces it, and the viewer is at{" "}
+          <a href="https://local.sentry.dev" target="_blank" rel="noopener noreferrer" className="underline">
+            local.sentry.dev
+          </a>
+          .
         </p>
         <a
           href={MIGRATION_GUIDE_URL}

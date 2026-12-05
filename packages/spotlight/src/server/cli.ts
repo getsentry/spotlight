@@ -158,7 +158,7 @@ export async function main({
   const spotlightVersion = process.env.npm_package_version || "{unknown}";
   logger.info(`Spotlight by Sentry - v${spotlightVersion}`);
   logger.warn(
-    `Spotlight has moved to \`sentry local\` (Sentry CLI v4). This is the last Spotlight release and it won't get updates. Migration guide: ${MIGRATION_GUIDE_URL}`,
+    `Spotlight has moved to \`sentry local\` (Sentry CLI v4). Spotlight 4.x won't get more updates. Migration guide: ${MIGRATION_GUIDE_URL}`,
   );
 
   metrics.count("cli.invocation", 1, {
